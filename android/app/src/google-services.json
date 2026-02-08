@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156666577029",
+    "project_id": "license-plate-checker-8a341",
+    "storage_bucket": "license-plate-checker-8a341.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156666577029:android:22b967d7d0bbe5b506e9ec",
+        "android_client_info": {
+          "package_name": "com.example.license_plate_checker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtkT4ve5oxdJRusvnU4WDP60Hp8IYyYSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
